@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="Kotmir Banner" width="100%">
+  <img src="assets/The-Ksiman_GitHub_Banner.webp" alt="Ksiman Banner" width="100%">
 </p>
 
-<h1 align="center">Привет, я Amir (Kotmir) 👋</h1>
+<h1 align="center">Привет, я Ksiman 👋</h1>
 
 <h3 align="center">Founder of KTM-Skins | Minecraft Developer & Tech Admin</h3>
 
